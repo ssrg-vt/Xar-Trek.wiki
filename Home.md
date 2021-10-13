@@ -4,4 +4,6 @@ The framework includes:
 1)Xar-Trek's compiler to generate multi-ISA binaries and FPGA implementations for a select set of application functions with very little programmer involvement  
 2)Xar-Trek's run-time to provide a scheduler infrastructure that monitors server workloads and migrates functions across heterogeneous-ISA CPUs and the FPGA   
 
-[Installation](https://github.com/ssrg-vt/Xar-Trek/wiki/Xar-Trek-Installation)
+[Installation](https://github.com/ssrg-vt/Xar-Trek/wiki/Xar-Trek-Installation)  
+
+[Utilization](https://github.com/ssrg-vt/Xar-Trek/wiki/Utilization)
