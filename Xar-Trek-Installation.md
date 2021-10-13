@@ -254,7 +254,7 @@ Xar-Trek Scheduler Server: waiting for connections...
 
 
 =
-Remote hardware set up (upon request)
+Remote hardware setup (upon request)
 --
 
 A complete hardware setup can be accessed remotely and consists of:  
