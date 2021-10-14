@@ -76,8 +76,8 @@ Install compiler at "~/pop_tool":
 
 Copy OpenCL libraries:   
 ~$ cp ~/popcorn-compiler/OpenCL_Libs/lib_x86-64/* ~/Pop_tool/x86_64/lib  
-~$ cp ~/popcorn-compiler/OpenCL_Libs/CL_Aarch64/* ~/Pop_tool/aarch64/lib/CL
-~$ cp ~/popcorn-compiler/OpenCL_Libs/CL_x86-64//* ~/Pop_tool/x86_64/lib/CL
+~$ cp ~/popcorn-compiler/OpenCL_Libs/CL_Aarch64/* ~/Pop_tool/aarch64/lib/CL  
+~$ cp ~/popcorn-compiler/OpenCL_Libs/CL_x86-64//* ~/Pop_tool/x86_64/lib/CL  
 
 
 3) Install Xilinx Vitis 2020.2  
