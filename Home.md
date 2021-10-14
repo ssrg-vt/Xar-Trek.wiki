@@ -8,4 +8,4 @@ The framework includes:
 
 [Binaries Generation](https://github.com/ssrg-vt/Xar-Trek/wiki/Generating-the-binaries-and-XCLBIN-files)  
 
-[Applications Execution](https://github.com/ssrg-vt/Xar-Trek/wiki/Preparing-the-applications-to-run)
+[Applications Execution](https://github.com/ssrg-vt/Xar-Trek/wiki/Applications-Execution)
