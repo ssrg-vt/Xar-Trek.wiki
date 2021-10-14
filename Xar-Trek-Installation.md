@@ -71,9 +71,13 @@ branch: xar-trek
 ~$ cd popcorn-compiler  
 ~$ git checkout origin/xar-trek -b xar-trek  
 
-Install compiler at POPCORN PATH:  
-~$ ./install_compiler.py --install-path \<POPCORN PATH\> --install-all --threads 32  
+Install compiler at "~/pop_tool":  
+~$ ./install_compiler.py --install-path ~/pop_tool --install-all --threads 32  
 
+Copy OpenCL libraries:   
+~$ cp ~/popcorn-compiler/OpenCL_Libs/lib_x86-64/* ~/Pop_tool/x86_64/lib  
+~$ cp ~/popcorn-compiler/OpenCL_Libs/CL_Aarch64/* ~/Pop_tool/aarch64/lib/CL
+~$ cp ~/popcorn-compiler/OpenCL_Libs/CL_x86-64//* ~/Pop_tool/x86_64/lib/CL
 
 
 3) Install Xilinx Vitis 2020.2  
