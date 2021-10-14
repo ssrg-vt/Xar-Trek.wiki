@@ -6,6 +6,6 @@ The framework includes:
 
 [Installation](https://github.com/ssrg-vt/Xar-Trek/wiki/Xar-Trek-Installation)  
 
-[Binaries generation](https://github.com/ssrg-vt/Xar-Trek/wiki/Generating-the-binaries-and-XCLBIN-files)  
+[Binaries Generation](https://github.com/ssrg-vt/Xar-Trek/wiki/Generating-the-binaries-and-XCLBIN-files)  
 
-[Executing the applications](https://github.com/ssrg-vt/Xar-Trek/wiki/Preparing-the-applications-to-run)
+[Applications Execution](https://github.com/ssrg-vt/Xar-Trek/wiki/Preparing-the-applications-to-run)
