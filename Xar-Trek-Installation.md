@@ -229,10 +229,12 @@ Xar-Trek Scheduler Server
 
 The scheduler server must be running before lunch any application and it must be copied to a specific folder.
   
-1) Copy the files in [Xar-Trek-Scheduler-Server](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Scheduler-Server) to  contents
-~$ cd; mkdir Pop_Scheduler; cd Pop_Scheduler; mkdir popcorn-compiler
-~$ cp Xar-Trek-Scheduler/* to ~/Pop_Scheduler/popcorn-compiler
-
+1) Create the specific folderServer)  
+~$ cd   
+~$ mkdir Pop_Scheduler  
+~$ cd Pop_Scheduler  
+~$ mkdir popcorn-compiler  
+Copy the files in [Xar-Trek-Scheduler-Server](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Scheduler-Server) to ~/Pop_Scheduler/popcorn-compiler
 
 2) Update the IP addresses  
 
