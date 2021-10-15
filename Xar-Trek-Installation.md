@@ -1,7 +1,3 @@
-
-
- 
-
 The installation of Xar-Trek assumes that two servers will be used to run the applications. The first one, an x86 server, must have installed the Popcorn Kernel, the Popcorn Compiler, Xilinx Vitis, Xilinx Run Time (XRT), and Xilinx Alveo U50 card deployment platform. The second one, an ARM server, must have installed the Popcorn Kernel.  
 
 The following steps will guide you through the installation process. After installing all the components of Xar-Trek, the folder "examples" contains detailed instructions to use Xar-Trek with a set of applications.  
@@ -25,10 +21,10 @@ The following steps will guide you through the installation process.
 1) Install Popcorn Kernel on x86 (mir4 machine at AISB building):   
 (Internal repo: https://popcorn.rasec.tech/popcorn-kernel.git "rasec/shared-libraries-4.4")  
 Public repo:  
-~$ git clone https://github.com/ssrg-vt/Xar-Trek.git (main branch)  
-~$ mkdir rasec  
-~$ mv Xar-Trek/ ~/rasec/popcorn-kernel  
-~$ cd ~/rasec/popcorn-kernel/  
+~$ git clone https://github.com/ssrg-vt/Xar-Trek.git (main branch)
+~$ mkdir rasec
+~$ mv Xar-Trek/ ~/rasec/popcorn-kernel
+~$ cd ~/rasec/popcorn-kernel/    
 Use our machine's configuration.  
 mir4：～$ cp ~/rasec/popcorn-kernel/kernel/popcorn/configs/config-x86_64-mir-ubuntu18 .config **(Only do this on mir4)**  
 ~$ make menuconfig (change kernel name to xar-trek)  
@@ -136,8 +132,8 @@ leg：～$ cp ~/rasec/popcorn-kernel/kernel/popcorn/configs/config-arm64-cavium 
 General setup  --->  
 (-xar-trek) Local version - append to kernel release  
 save and exit  
-~$ make -j96  
-~$ make modules -j96  
+~$ make -j(number_of_cores)    
+~$ make modules -j(number_of_cores)    
 ~$ sudo make modules_install  
 ~$ sudo make install  
 ...  
@@ -248,6 +244,7 @@ cd ~/Pop_Scheduler/popcorn-scheduler/
 ~$ gcc -O3 -Wall -I./ ./xar-trek_sch_server.c ./mytimer.c -lpthread -o xar-trek-sch_server
 
 4) Start the scheduler server  
+~$ /
 ~$ ./pop_server
 
 
