@@ -227,13 +227,11 @@ cp build/x86_64/libmigrate.a ~/pop_tool/x86_64/lib/
 Xar-Trek Scheduler Server
 --
 
-The scheduler server must be running before lunch any application.  
-
-It must also contain the IP addresses of each machine. The compiler folder must be in a specific location
-
-1) copy Xar-Trek-Compiler contents
+The scheduler server must be running before lunch any application and it must be copied to a specific folder.
+  
+1) Copy the files in [Xar-Trek-Scheduler-Server](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Scheduler-Server) to  contents
 ~$ cd; mkdir Pop_Scheduler; cd Pop_Scheduler; mkdir popcorn-compiler
-~$ cp Xar-Trek-Compiler/* to ~/Pop_Scheduler/popcorn-compiler
+~$ cp Xar-Trek-Scheduler/* to ~/Pop_Scheduler/popcorn-compiler
 
 
 2) Update the IP addresses  
