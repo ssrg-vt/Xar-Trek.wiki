@@ -35,8 +35,8 @@ mir4：～$ cp ~/rasec/popcorn-kernel/kernel/popcorn/configs/config-x86_64-mir-u
 General setup  --->  
 (-xar-trek) Local version - append to kernel release  
 save and exit  
-~$ make -j96  
-~$ make modules -j96  
+~$ make -j(number_of_cores)  
+~$ make modules -j(number_of_cores)  
 ~$ sudo make modules_install  
 ~$ sudo make install  
 ...  
