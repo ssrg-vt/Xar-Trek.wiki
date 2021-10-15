@@ -229,20 +229,27 @@ Xar-Trek Scheduler Server
 
 The scheduler server must be running before lunch any application.  
 
-It must also contain the IP addresses of each machine.
+It must also contain the IP addresses of each machine. The compiler folder must be in a specific location
 
-1) Update the IP addresses  
+1) copy Xar-Trek-Compiler contents
+~$ cd; mkdir Pop_Scheduler; cd Pop_Scheduler; mkdir popcorn-compiler
+~$ cp Xar-Trek-Compiler/* to ~/Pop_Scheduler/popcorn-compiler
+
+
+2) Update the IP addresses  
 
 cd ~/Pop_Scheduler/popcorn-scheduler/  
-vi popcorn_sched_server.c  
+~$ vi popcorn_sched_server.c  
 #define POPCORN_X86 "10.1.10.14" /* TODO - change it according to your setup */  
 #define POPCORN_ARM "10.1.1.51" /* TODO - change it according to your setup */  
 
 
-2) Compile the scheduler server  
-gcc -O3 -Wall -I./ ./xar-trek_sch_server.c ./mytimer.c -lpthread -o xar-trek-sch_server
+3) Compile the scheduler server  
+~$ gcc -O3 -Wall -I./ ./xar-trek_sch_server.c ./mytimer.c -lpthread -o xar-trek-sch_server
 
-3) Start the scheduler server  
+4) Start the scheduler server  
+~$ ./pop_server
+
 
 It shows at the beginning the available hardware kernels on the XCLBIN file:  
 
