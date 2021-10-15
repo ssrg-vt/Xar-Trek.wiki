@@ -1,8 +1,8 @@
-The first step to run the applications is to create on both servers (x86 and ARM) a folder with the same absolute path.  
+The first step to run the applications is to create a folder with the same absolute path on both servers (x86 and ARM).  
 
 The XCLBIN(s) file(s) must be stored on the x86 machine folder and copied to the scheduler server folder.  
 
-Before running the applications, it is necessary to make a copy of the respective binary to a file without the suffix. One of the files will be used to start the application on the x86 machine and the other one must be in the ARM server.
+Before running the applications, it is necessary to copy the respective binary to a file without the suffix. One of the files will be used to start the application on the x86 machine, and the other one must be in the ARM server.
 
 For example, if an application name is FaceDet320, there must be on the x86 machine three executables: FaceDet320_x86-64, FaceDet320_aarch64, FaceDet320. The last one is a copy of the executable related to the target machine that it will run.  
 
@@ -16,14 +16,14 @@ On the ARM server, the folder will look like this:
 
 The Xar-Trek scheduler uses two tables to dynamically migrate the applications among the target platforms. The threshold estimator tool is responsible for the automatic generation of these tables before running the applications. 
 
-You must copy the [Threshold Estimator Tool](https://github.com/ssrg-vt/popcorn-compiler/blob/xar-trek/Xar-Trek-Scripts/Xar-Trek-Threshold-Estimator.sh) to the same folder containing the binaries and XCLBIN files, on the x86 server.  
+You must copy the [Threshold Estimator Tool](https://github.com/ssrg-vt/popcorn-compiler/blob/xar-trek/Xar-Trek-Scripts/Xar-Trek-Threshold-Estimator.sh) to the same folder containing the binaries and XCLBIN files on the x86 server.  
 
 Then, these two commands start the estimator tool: 
 
 ~$ source /opt/xilinx/xrt/setup.sh  
 ~$ ./Xar-Trek-Threshold-Estimator.sh
 
-The last step before running the applications and starting migration them through the available platforms, is the activation of the scheduler server.
+The last step before running the applications and starting migration them through the available platforms is activating the scheduler server.
 
 These are the steps:  
 1) Open a new terminal    
@@ -51,10 +51,7 @@ KNL_Mod_CG_A
 Xar-Trek Scheduler Server: waiting for connections...  
 
 
-
-
-
-If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server it is necessary to execute the following command on the applications folder and on the scheduler server folder:  
+If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server, it is necessary to execute the following command on the applications folder and the scheduler server folder:  
 
 ~$ export XCL_EMULATION_MODE=sw_emu
 
