@@ -225,7 +225,7 @@ Xar-Trek Scheduler Server
 
 The scheduler server must be running before lunch any application and it must be copied to a specific folder.
   
-1) Create the specific folderServer)  
+1) Create the specific folder on the x86 Server  
 ~$ cd   
 ~$ mkdir Pop_Scheduler  
 ~$ cd Pop_Scheduler  
@@ -242,23 +242,6 @@ cd ~/Pop_Scheduler/popcorn-scheduler/
 
 3) Compile the scheduler server  
 ~$ gcc -O3 -Wall -I./ ./xar-trek_sch_server.c ./mytimer.c -lpthread -o xar-trek-sch_server
-
-4) Start the scheduler server  
-~$ /
-~$ ./pop_server
-
-
-It shows at the beginning the available hardware kernels on the XCLBIN file:  
-
-******************** Xar-Trek Scheduler Server ****************  
-Available Hardware Kernels:  
-KNL_HW_DigitRec_sw  
-KNL_HW_Digit_500_Rec_sw  
-KNL_HW_face_640_detect_sw  
-KNL_HW_face_detect_sw  
-KNL_Mod_CG_A  
-
-Xar-Trek Scheduler Server: waiting for connections...  
 
 
 =
