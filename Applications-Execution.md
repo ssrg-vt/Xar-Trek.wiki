@@ -34,6 +34,26 @@ These are the steps:
 
 4) ~$ ./pop_server  
 
+4) Start the scheduler server  
+~$ source /opt/xilinx/xrt/setup.sh
+~$ ./pop_server
+
+The scheduler server shows at the beginning the available hardware kernels on the XCLBIN file:  
+
+******************** Xar-Trek Scheduler Server ****************  
+Available Hardware Kernels:  
+KNL_HW_DigitRec_sw  
+KNL_HW_Digit_500_Rec_sw  
+KNL_HW_face_640_detect_sw  
+KNL_HW_face_detect_sw  
+KNL_Mod_CG_A  
+
+Xar-Trek Scheduler Server: waiting for connections...  
+
+
+
+
+
 If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server it is necessary to execute the following command on the applications folder and on the scheduler server folder:  
 
 ~$ export XCL_EMULATION_MODE=sw_emu
