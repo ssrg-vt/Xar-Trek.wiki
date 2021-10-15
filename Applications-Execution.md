@@ -36,5 +36,8 @@ source /opt/xilinx/xrt/setup.sh
 Before running the threshold estimator tool and the scheduler, this command must be executed:  
 source /opt/xilinx/xrt/setup.sh
 
+SW Emulation
+
+export XCL_EMULATION_MODE=sw_emu
 
 
