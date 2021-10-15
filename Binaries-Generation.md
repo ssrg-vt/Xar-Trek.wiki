@@ -18,4 +18,4 @@ These are the steps needed to generate the binary files for the CPUs and the XCL
 
 All the files needed to run the applications will be available on the folder /Xar-Trek-BIN
 
-You can now proceed to the Applications 
+You can now proceed to the [Applications Execution](https://github.com/ssrg-vt/Xar-Trek/wiki/Applications-Execution) page.
