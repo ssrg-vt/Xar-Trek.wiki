@@ -1,12 +1,6 @@
-The Xar-Trek binary generation assumes that the application was correctly implemented on Popcorn Linux.
+The Xar-Trek binary generation assumes that the application was correctly implemented on [Popcorn Linux](https://github.com/ssrg-vt/popcorn-kernel/wiki).
 
-It is not necessary to modify any source files to use Xar-Trek. The folder [Xar-Trek-Examples](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Examples)contains two applications (face detection; digit recognition) that can be used to check the tool.
-
-
-
-
-Compile all applications using Popcorn (without migration)  
-The Makefile template can be found at Xar-Trek-Scripts
+It is not necessary to modify any source files to use Xar-Trek. The folder [Xar-Trek-Examples](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Examples) contains two applications (face detection; digit recognition) that can be used as test cases.
 
 Create the folder xar-trek-app
 
