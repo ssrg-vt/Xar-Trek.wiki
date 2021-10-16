@@ -47,8 +47,9 @@ The Xar-Trek scheduler uses two tables to dynamically migrate the applications a
 
 You must copy the [Threshold Estimator Tool](https://github.com/ssrg-vt/popcorn-compiler/blob/xar-trek/Xar-Trek-Scripts/Xar-Trek-Threshold-Estimator.sh) to the same folder containing the binaries and XCLBIN files on the x86 server.  
 
-If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server, it is necessary to execute the following command on the applications folder:    
+If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server, it is necessary to execute the following commands on the applications folder:    
 
+~$ source /tools/Xilinx/Vitis/2020.2/settings64.sh
 ~$ export XCL_EMULATION_MODE=sw_emu
 
 Then, these two commands start the estimator tool: 
