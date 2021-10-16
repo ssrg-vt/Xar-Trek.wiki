@@ -57,3 +57,6 @@ Then, these two commands start the estimator tool:
 ~$ source /opt/xilinx/xrt/setup.sh  
 ~$ ./Xar-Trek-Threshold-Estimator.sh
 
+## Congratulations!!
+
+**You are now able to run your applications through Xar-Trek**
