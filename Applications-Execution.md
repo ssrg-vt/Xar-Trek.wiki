@@ -1,6 +1,6 @@
 The first step to run the applications is to create a folder with the same absolute path on both servers (x86 and ARM).  
 
-The XCLBIN(s) file(s) must be stored only on the x86 machine folder.  
+The XCLBIN(s) file(s) must be stored only on the x86 machine folder.  **All the applications must be run on the x86 server.**
 
 Before running the applications, it is necessary to copy the respective binary to a file without the suffix. One of the files will be used to start the application on the x86 machine, and the other one must be in the ARM server.
 
