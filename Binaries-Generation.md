@@ -16,7 +16,9 @@ These are the steps needed to generate the binary files for the CPUs and the XCL
 
 ~$ Xar-Trek-Run.sh xar-trek.cfg
 
-All the files needed to run the applications will be available on the folder /Xar-Trek-BIN
+All the files needed to run the applications will be available on the folder /Xar-Trek-BIN.  
+
+The script also copies the first version of two tables (Execution Time; Thresholds) to the folder ~/Pop_Scheduler/popcorn-scheduler                                                                                                                                                                                        
 
 You can now proceed to the [Applications Execution](https://github.com/ssrg-vt/Xar-Trek/wiki/Applications-Execution) page.
 
