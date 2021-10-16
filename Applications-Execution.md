@@ -14,16 +14,7 @@ On the ARM server, the folder will look like this:
 
 ![ARM Folder](https://github.com/ssrg-vt/Xar-Trek/blob/main/images/ARM_Folders.png) 
 
-The Xar-Trek scheduler uses two tables to dynamically migrate the applications among the target platforms. The threshold estimator tool is responsible for the automatic generation of these tables before running the applications. 
-
-You must copy the [Threshold Estimator Tool](https://github.com/ssrg-vt/popcorn-compiler/blob/xar-trek/Xar-Trek-Scripts/Xar-Trek-Threshold-Estimator.sh) to the same folder containing the binaries and XCLBIN files on the x86 server.  
-
-Then, these two commands start the estimator tool: 
-
-~$ source /opt/xilinx/xrt/setup.sh  
-~$ ./Xar-Trek-Threshold-Estimator.sh
-
-The last step before running the applications and starting migration them through the available platforms is activating the scheduler server.
+The next step before running the applications and starting migration them through the available platforms is activating the scheduler server.
 
 These are the steps to activate the scheduler server:  
 1) Open a new terminal    
@@ -47,3 +38,15 @@ Xar-Trek Scheduler Server: waiting for connections...
 If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server, it is necessary to execute the following command on the applications folder and the scheduler server folder:  
 
 ~$ export XCL_EMULATION_MODE=sw_emu
+
+
+
+The Xar-Trek scheduler uses two tables to dynamically migrate the applications among the target platforms. The threshold estimator tool is responsible for the automatic generation of these tables before running the applications. 
+
+You must copy the [Threshold Estimator Tool](https://github.com/ssrg-vt/popcorn-compiler/blob/xar-trek/Xar-Trek-Scripts/Xar-Trek-Threshold-Estimator.sh) to the same folder containing the binaries and XCLBIN files on the x86 server.  
+
+Then, these two commands start the estimator tool: 
+
+~$ source /opt/xilinx/xrt/setup.sh  
+~$ ./Xar-Trek-Threshold-Estimator.sh
+
