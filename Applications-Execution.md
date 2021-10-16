@@ -14,6 +14,12 @@ On the ARM server, the folder will look like this:
 
 ![ARM Folder](https://github.com/ssrg-vt/Xar-Trek/blob/main/images/ARM_Folders.png) 
 
+
+If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server, it is necessary to execute the following command on the applications folder:    
+
+~$ export XCL_EMULATION_MODE=sw_emu
+
+
 The next step before running the applications and starting migration them through the available platforms is activating the scheduler server.
 
 These are the steps to activate the scheduler server:  
@@ -34,10 +40,6 @@ KNL_HW_face_detect_sw
 
 Xar-Trek Scheduler Server: waiting for connections...  
 
-
-If the option of software emulation was used in the configuration file, before running the threshold estimator tool and the scheduler server, it is necessary to execute the following command on the applications folder and the scheduler server folder:  
-
-~$ export XCL_EMULATION_MODE=sw_emu
 
 
 
