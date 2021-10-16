@@ -221,7 +221,7 @@ cp build/x86_64/libmigrate.a ~/pop_tool/x86_64/lib/
 Xar-Trek Scheduler Server
 --
 
-The scheduler server must be running before lunch any application, and it must be copied to a specific folder.
+The scheduler server must be running before launching any application, and it must be copied to a specific folder.
   
 1) Create the specific folder on the x86 Server  
 ~$ cd   
