@@ -1,6 +1,6 @@
 The first step to run the applications is to create a folder with the same absolute path on both servers (x86 and ARM).  
 
-The XCLBIN(s) file(s) must be stored on the x86 machine folder and copied to the scheduler server folder.  
+The XCLBIN(s) file(s) must be stored only on the x86 machine folder.  
 
 Before running the applications, it is necessary to copy the respective binary to a file without the suffix. One of the files will be used to start the application on the x86 machine, and the other one must be in the ARM server.
 
