@@ -10,7 +10,7 @@ These are the steps needed to generate the binary files for the CPUs and the XCL
 
 3) Copy all files from  [Xar-Trek-Scripts](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Scripts) to the work folder  
 
-4) Edit "xar-trek.cfg" file accordingly (see comments embedded in the file). The provided file already contains the configuration to implement the two examples  
+4) Edit "xar-trek.cfg" file accordingly (see comments embedded in the file). The provided file already contains the configuration to implement the two examples in software emulation mode for the FPGA card 
 
 5) Execute the main script:
 
