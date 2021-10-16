@@ -1,8 +1,6 @@
 The installation of Xar-Trek assumes that two servers will be used to run the applications. The first one, an x86 server, must have installed the Popcorn Kernel, the Popcorn Compiler, Xilinx Vitis, Xilinx Run Time (XRT), and Xilinx Alveo U50 card deployment platform. The second one, an ARM server, must have installed the Popcorn Kernel.  
 
-The following steps will guide you through the installation process. After installing all the components of Xar-Trek, the folder "examples" contains detailed instructions to use Xar-Trek with a set of applications.  
-
-
+The following steps will guide you through the installation process. If using remote access to evaluate Xar-Trek, these steps are not necessary.
 
 =
 x86 Server Installation 
