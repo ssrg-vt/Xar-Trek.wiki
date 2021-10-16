@@ -35,8 +35,8 @@ The scheduler server shows at the beginning the available hardware kernels on th
 
 ******************** Xar-Trek Scheduler Server ****************  
 Available Hardware Kernels:  
-KNL_HW_DigitRec_sw  
 KNL_HW_face_detect_sw  
+KNL_HW_DigitRec_sw  
 
 Xar-Trek Scheduler Server: waiting for connections...  
 
