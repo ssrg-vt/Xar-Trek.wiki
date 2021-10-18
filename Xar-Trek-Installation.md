@@ -76,6 +76,10 @@ Copy OpenCL header files:
 
 3) Install Xilinx Vitis 2020.2  
 
+Please, check the compatibility with your OS at:
+
+https://www.xilinx.com/html_docs/xilinx2020_2/vitis_doc/acceleration_installation.html#vhc1571429852245
+
 https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vitis/2020-2.html
 
 
