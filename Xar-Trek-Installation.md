@@ -163,8 +163,9 @@ Popcorn Messaging Layer
 
 Popcorn uses a messaging module to communicate between the servers. 
 Both message layer modules contain the servers' IPs hardcoded in the source code.
-It is necessary to compile the message layer modules for x86 and ARM and load them on each server.
-In this example, the x86 server IP is 10.1.1.14, and the ARM server IP is 10.1.1.51.
+It is necessary to compile the message layer modules for x86 and ARM and load them on each server.  
+
+In this example, the x86 server IP is 10.1.10.14, and the ARM server IP is 10.1.1.51.  
 
 1) Compile the message layer module **(repeat for each machine, x86 and ARM)**.
 
