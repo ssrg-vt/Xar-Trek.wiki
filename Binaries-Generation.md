@@ -13,11 +13,11 @@ These are the steps needed to generate the binary files for the CPUs and the XCL
 4) Edit "xar-trek.cfg" file accordingly (see comments embedded in the file). The provided file already contains the configuration to implement the two examples in software emulation mode for the FPGA card 
 
 5) Change permissions for the scripts on the work folder)  
-chmod +x ./*sh
+~$ chmod +x ./*sh
 
-6) Execute the main script:
+6) Execute the main script:  
 
-~$ Xar-Trek-Run.sh xar-trek.cfg
+~$ ./Xar-Trek-Run.sh xar-trek.cfg
 
 All the files needed to run the applications will be available on the folder /Xar-Trek-BIN.  
 
