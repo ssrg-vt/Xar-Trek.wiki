@@ -2,7 +2,7 @@ The Xar-Trek binary generation assumes that the application was correctly implem
 
 It is not necessary to modify any source files to use Xar-Trek. The folder [Xar-Trek-Examples](https://github.com/ssrg-vt/popcorn-compiler/tree/xar-trek/Xar-Trek-Examples) contains two applications (face detection; digit recognition) that can be used as test cases.
 
-These are the steps needed to generate the binary files for the CPUs and the XCLBIN file for the FPGA (*run these steps only on the x86 server*):  
+These are the steps needed to generate the binary files for the CPUs and the XCLBIN file for the FPGA **(run these steps only on the x86 server)**:  
 
 1) Create a work folder 
 
