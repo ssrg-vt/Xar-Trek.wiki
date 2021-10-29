@@ -9,7 +9,7 @@ Before running the applications, on each server (x86, ARM), it is necessary to c
 
 One of the files will be used to start the application on the x86 machine, and the other one must be in the ARM server.
 
-For example, if an application name is FaceDet320, there must be on the x86 machine three executables: FaceDet320_x86-64, FaceDet320_aarch64, FaceDet320. The last one is a copy of the executable related to the target machine that it will run.  
+For example, if an application name is FaceDet320, there must be on the x86 machine three executables: FaceDet320_x86-64, FaceDet320_aarch64, FaceDet320 (a copy of FaceDet320_x86-64).  
 
 On the x86 server, these would be the executable files:
 
