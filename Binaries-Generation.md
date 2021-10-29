@@ -16,7 +16,6 @@ These are the steps needed to generate the binary files for the CPUs and the XCL
 ~$ chmod +x ./*sh
 
 6) Execute the main script:  
-
 ~$ ./Xar-Trek-Run.sh xar-trek.cfg
 
 All the files needed to run the applications will be available on the folder /Xar-Trek-BIN.  
