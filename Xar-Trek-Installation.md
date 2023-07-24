@@ -1,6 +1,6 @@
 The installation of Xar-Trek assumes that two servers will be used to run the applications. The first one, an x86 server, must have installed the Popcorn Kernel, the Popcorn Compiler, Xilinx Vitis, Xilinx Run Time (XRT), and Xilinx Alveo U50 card deployment platform. The second one, an ARM server, must have installed the Popcorn Kernel.  
 
-The following steps will guide you through the installation process. If using [remote access](https://github.com/ssrg-vt/Xar-Trek/wiki/Xar-Trek-Installation#remote-hardware-setup-upon-request) to evaluate Xar-Trek, these steps are not necessary.
+The following steps will guide you through the installation process. 
 
 =
 x86 Server Installation 
@@ -246,22 +246,6 @@ cd ~/Pop_Scheduler/popcorn-scheduler/
 
 3) Compile the scheduler server  
 ~$ gcc -O3 -Wall -I./ ./xar-trek_sch_server.c ./mytimer.c -lpthread -o xar-trek-sch_server
-
-
-=
-Remote hardware setup (upon request)
---
-
-A complete hardware setup can be accessed remotely and consists of:  
-a) Dell 7920 server (Xeon Bronze 3104 CPU, 1.7GHz, 6 cores, 64GB)  
-b) Cavium ThunderX server (ARM CPU, 2GHz, 96 cores, 128GB)  
-c) Xilinx Alveo U50 card  
-
-
-
-
-The remote access is available upon request.  
-Please, send an e-mail to edsonh@vt.edu explaining why you need to use our machines, and we'll do our best to grant you access.
 
 
 ***********************************************************
